@@ -1,0 +1,6 @@
+{
+  "name": "학교 선생님 호출 키오스크",
+  "description": "학생들이 교무실 밖에서 선생님을 호출할 수 있는 음성 안내 키오스크 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
